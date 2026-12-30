@@ -4,5 +4,11 @@ public class Git_Basic{
 		System.out.println("Git Basic Command");
 
 		System.out.println("Changes from - Developer-1");
+
 	}
+
+	public static int calculationByDev2(){
+		System.out.println("Calculation done by: Dev2");
+	}
+
 }
