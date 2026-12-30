@@ -5,4 +5,11 @@ public class Git_Basic{
 
 		System.out.println("Changes from - Developer-1");
 	}
+
+	public static int calculationByDev1(int a,int b){
+		int sum = a+b;
+		return sum;
+		System.out.println("Calculation done by: Dev1");
+	}
+
 }
