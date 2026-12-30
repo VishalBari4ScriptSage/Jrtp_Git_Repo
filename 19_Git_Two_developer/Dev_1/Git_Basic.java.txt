@@ -7,7 +7,9 @@ public class Git_Basic{
 
 	}
 
-	public static int calculationByDev2(){
+	public static int calculationByDev2(int a,int b){
+		int sum = a+b;
+		return sum;
 		System.out.println("Calculation done by: Dev2");
 	}
 
